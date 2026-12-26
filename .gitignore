@@ -14,8 +14,8 @@ dist-ssr
 
 # Variables de entorno sensibles
 .env
-.env.production
-.env.local
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
