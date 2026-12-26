@@ -26,7 +26,7 @@ const LoginForm = ({ onToggle }) => {
             // Llama al login unificado
             const data = await authService.login(email, password);
             
-            const response = await fetch('http://localhost:4000/api/auth/login', {
+            const response = await fetch(`${import.meta.env.VITE_API_URL || 'http://localhost:4000'}/api/auth/login`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
